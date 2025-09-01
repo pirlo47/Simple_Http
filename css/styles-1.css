@@ -1,0 +1,52 @@
+/* 
+all content will be shifted by 20x from the left 
+*/
+
+body{
+    margin-left: 20px; 
+}
+
+/* 
+Change the font of the heading 
+*/
+h1 {
+    font-family: sans-serif;
+    color: navy;
+}
+
+/* 
+Paragraph content should be rendered with a larger font-size
+*/
+p{
+    font-size: larger;
+}
+
+/* 
+Add padding on the top and bottom for ul 
+limit width 
+add a border around the entire list 
+*/
+ul{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 30%; 
+    border: 1px solid grey;
+}
+
+/* 
+Each list item should have a margin of 10px all around it
+*/
+
+ul li{
+    margin: 10px;
+}
+
+/* 
+Make the emphasis text bold and background light 
+*/
+
+em{
+    background-color: #ffffe0;
+    font-weight: bold;
+    font-family: sans-serif;
+}

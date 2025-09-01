@@ -1,0 +1,48 @@
+/* 
+Setting the style for the body means all text content will be default to the specified style
+*/
+
+body{
+    margin-left: 20px;
+
+    background-color: rgb(48, 48, 54);
+
+    font-family: monospace;
+
+    color: greenyellow;
+}
+
+ul {
+    /* Disable the bullet point markers */
+    list-style-type: none; 
+
+    
+    margin: 0;
+    padding: 0;
+    
+    /* Force anything that comes after the list to be below it */
+    overflow:hidden; 
+    
+}
+
+ul li{
+    /* position left horizontally  */
+    float: left;
+
+    padding: 10px; 
+
+    font-size: 120%;
+
+
+    color: white; 
+}
+/* Declare the style when the mouse is hored over a list item */
+
+li:hover {
+    /* Change color to black  */
+    color: black;
+
+    /* And chane background to the shade of green */
+    background-color: green;
+}
+
